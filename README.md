@@ -63,7 +63,7 @@ An intelligent automation tool that helps you find and apply for jobs using AI. 
        '1. Read my cv with read_cv\n'
        '2. Find Frontend Developer for remote positions for Mid to Senior level\n'
        '3. Save them to a file\n'
-       '4. Search at company: Google'
+       '4. Search at any company or sites that has remote jobs\n'
    )
    ```
 
